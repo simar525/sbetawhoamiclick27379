@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "https://whoami-yryx.onrender.com/$1"
+ }
+  ]
+}
